@@ -1,0 +1,15 @@
+{
+  "name": "rendering-strategies-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A dependency-free lab for comparing CSR, SSR, SSG, ISR, and Streaming SSR.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node src/server/server.js",
+    "dev": "node --watch src/server/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

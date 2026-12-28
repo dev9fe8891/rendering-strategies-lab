@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Ceramic Mug",
+    "description": "A minimal ceramic mug for everyday coffee.",
+    "price": 12,
+    "image": "/assets/products/ceramic-mug.svg"
+  },
+  {
+    "id": 2,
+    "name": "Notebook",
+    "description": "A simple notebook for ideas and plans.",
+    "price": 18,
+    "image": "/assets/products/notebook.svg"
+  },
+  {
+    "id": 3,
+    "name": "Desk Lamp",
+    "description": "A modern lamp for a focused workspace.",
+    "price": 35,
+    "image": "/assets/products/desk-lamp.svg"
+  },
+  {
+    "id": 4,
+    "name": "Wrist Watch",
+    "description": "A classic watch for everyday use.",
+    "price": 49,
+    "image": "/assets/products/wrist-watch.svg"
+  }
+]
