@@ -10,6 +10,21 @@ A dependency-free Node.js project for exploring and comparing five web rendering
 
 The project uses Node.js built-in modules, HTML, CSS, and Vanilla JavaScript. It does not use a frontend framework or third-party npm packages.
 
+## Live Demo
+
+**Explore the project online:**  
+[https://rendering-strategies-lab.5goosh.ir/](https://rendering-strategies-lab.5goosh.ir/)
+
+The project is deployed and publicly accessible. You can explore all five rendering strategies directly in your browser without installing or running anything locally.
+
+| Rendering Strategy | Live Demo                                                          |
+| ------------------ | ------------------------------------------------------------------ |
+| CSR                | [/csr](https://rendering-strategies-lab.5goosh.ir/csr)             |
+| SSR                | [/ssr](https://rendering-strategies-lab.5goosh.ir/ssr)             |
+| SSG                | [/ssg](https://rendering-strategies-lab.5goosh.ir/ssg)             |
+| ISR                | [/isr](https://rendering-strategies-lab.5goosh.ir/isr)             |
+| Streaming SSR      | [/streaming](https://rendering-strategies-lab.5goosh.ir/streaming) |
+
 ## Overview
 
 Each strategy serves the same product data and uses a shared page template, stylesheet, product-card markup, and browser-side interactions.
